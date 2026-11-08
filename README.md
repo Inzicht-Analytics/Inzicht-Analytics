@@ -14,14 +14,17 @@ Western Cape, South Africa · working remotely · [Portfolio](https://inzicht-an
 | ↳ **[Feno Diary](https://github.com/Inzicht-Analytics/feno-showcase#feno-diary)** | Growers log their season per block, offline in the orchard, in English and Afrikaans |
 | ↳ **[Feno Forecasting](https://github.com/Inzicht-Analytics/feno-showcase#feno-forecasting)** | Automatic weather and heat units per farm, and a harvest forecast per block: how much, when and which weeks |
 | ↳ **[Feno Ops](https://github.com/Inzicht-Analytics/feno-showcase#feno-ops)** | The exporter's planning view of farms that chose to share, scoped with an export company's commercial and technical staff |
+| ↳ **[Feno Design](https://github.com/Inzicht-Analytics/feno-design)** | The brand library I specified and chose from three directions: design tokens the app, the tests and a Figma file all read, 21 growth-stage drawings drawn in code, contrast checked in light and dark on every change |
 | **[Admin screen prototypes](https://inzicht-analytics.github.io/#prototypes)** · commission system | Clickable prototypes for non-technical users, with the data rules enforced and a developer view of every rule |
 | **[Portfolio](https://inzicht-analytics.github.io/)** · case studies | Private wealth platforms, a global CRM rebuild for Visa, HSBC and Coutts, and CX research for Altron Group |
 
 ### Feno in numbers
 
-- 105 pull requests merged, 75 issues closed, 7 dated milestones
-- 580+ unit and browser tests and 28 database rule suites, run on every change
+- 122 pull requests merged, 86 issues closed, 7 dated milestones
+- 900+ unit and browser tests and 33 database rule suites, run on every change
+- A brand library with design tokens, a Figma mirror and a first re-skin shipped before the first picks
 - Works offline in the orchard, in English and Afrikaans, with privacy built into the database
+- Grower feedback turned into shipped changes the same day: ten points in, three pull requests out on 8 Nov 2026
 
 ## How I work with AI
 
