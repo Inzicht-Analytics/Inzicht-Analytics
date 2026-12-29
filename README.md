@@ -20,8 +20,8 @@ Western Cape, South Africa · working remotely · [Portfolio](https://inzicht-an
 
 ### Feno in numbers
 
-- 122 pull requests merged, 86 issues closed, 7 dated milestones
-- 900+ unit and browser tests and 33 database rule suites, run on every change
+- 261 pull requests merged and 171 issues closed by 29 December 2026
+- 3,000+ unit and browser tests and 95 database rule suites, run on every change
 - A brand library with design tokens, a Figma mirror and a first re-skin shipped before the first picks
 - Works offline in the orchard, in English and Afrikaans, with privacy built into the database
 - Grower feedback turned into shipped changes the same day: ten points in, three pull requests out on 8 Nov 2026
