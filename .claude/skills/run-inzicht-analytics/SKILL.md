@@ -3,8 +3,9 @@ name: run-inzicht-analytics
 description: Run and drive the page in the Inzicht-Analytics profile repository. Use when asked to open, serve or screenshot its index.html, try the "Inzicht Assistant" chat, or check a change to the page in a browser.
 ---
 
-This repository is the organisation's GitHub profile: `README.md` is what GitHub shows, and `index.html` is one
-self-contained page (styles and script inline, no build, no dependencies, no tests). Drive the page with
+This repository is the Inzicht-Analytics GitHub profile: `README.md` is what GitHub shows, and `index.html` is one
+self-contained page (styles and script inline, no build, no dependencies, no tests). It is not the public portfolio:
+that is the separate `inzicht-analytics.github.io` repository. Drive the page with
 `.claude/skills/run-inzicht-analytics/driver.cjs`, which serves the folder and opens it in a headless Chromium;
 commands go in on stdin, one per line.
 
