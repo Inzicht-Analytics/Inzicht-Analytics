@@ -15,7 +15,8 @@ Western Cape, South Africa · working remotely · [Portfolio](https://inzicht-an
 | ↳ **[Feno Forecasting](https://github.com/Inzicht-Analytics/feno-showcase#feno-forecasting)** | Automatic weather and heat units per farm, and a harvest forecast per block: how much, when and which weeks |
 | ↳ **[Feno Ops](https://github.com/Inzicht-Analytics/feno-showcase#feno-ops)** | The exporter's planning view of farms that chose to share, scoped with an export company's commercial and technical staff |
 | ↳ **[Feno Design](https://github.com/Inzicht-Analytics/feno-design)** | The brand library I specified and chose from three directions: design tokens the app, the tests and a Figma file all read, 21 growth-stage drawings drawn in code, contrast checked in light and dark on every change |
-| **[Admin screen prototypes](https://inzicht-analytics.github.io/#prototypes)** · commission system | Clickable prototypes for non-technical users, with the data rules enforced and a developer view of every rule |
+| **[DevPilot](https://github.com/Inzicht-Analytics/devpilot)** · a supervised development agent, in progress | AI with guardrails: it reads and plans, refuses every other action by default, and waits for the owner's approval |
+| **[Career Journey](https://github.com/Inzicht-Analytics/career-journey)** · a job-search workspace | Tracks opportunities and follow-ups, imports listings from employers' own job boards and scores each role's fit with the reasons shown |
 | **[Portfolio](https://inzicht-analytics.github.io/)** · case studies | Private wealth platforms, a global CRM rebuild for Visa, HSBC and Coutts, and CX research for Altron Group |
 
 ### Feno in numbers
